@@ -1,0 +1,52 @@
+# Requirements for Cyber Threat Detection using Deep Learning
+# 
+# This requirements.txt file contains all necessary dependencies for the
+# cybersecurity threat detection project using PyTorch and deep learning.
+#
+# Project: Cyber Threat Detection Neural Network
+# Purpose: Educational implementation inspired by DataCamp
+# Dataset: BETH Dataset for cybersecurity research
+# 
+# Installation: pip install -r requirements.txt
+
+# Core Data Science Libraries
+pandas>=1.5.0                  # Data manipulation and analysis
+numpy>=1.21.0                  # Numerical computing foundation
+scikit-learn>=1.1.0            # Machine learning utilities and metrics
+
+# Deep Learning Framework
+torch>=2.0.0                   # PyTorch deep learning framework
+torchmetrics>=0.11.0           # PyTorch metrics for model evaluation
+
+# Jupyter Notebook Environment
+jupyter>=1.0.0                 # Jupyter notebook server
+ipython>=8.0.0                 # Enhanced interactive Python shell
+notebook>=6.4.0                # Classic Jupyter notebook interface
+
+# Data Visualization (Optional but recommended)
+matplotlib>=3.5.0              # Basic plotting functionality
+seaborn>=0.11.0                # Statistical data visualization
+
+# Development and Code Quality
+tqdm>=4.64.0                   # Progress bars for long-running operations
+
+# System and Compatibility
+typing-extensions>=4.0.0       # Backports for type hints (Python <3.10)
+
+# Optional GPU Support (uncomment if using CUDA)
+# torch[cuda]>=2.0.0           # PyTorch with CUDA support
+# torchvision>=0.15.0          # Computer vision utilities (if needed)
+
+# Version Notes:
+# - torch>=2.0.0: Latest stable PyTorch with improved performance
+# - torchmetrics>=0.11.0: Comprehensive metrics library for PyTorch
+# - scikit-learn>=1.1.0: For preprocessing and additional evaluation metrics
+# - pandas>=1.5.0: For efficient data loading and manipulation
+#
+# For CPU-only installation, the above requirements are sufficient.
+# For GPU acceleration, ensure CUDA-compatible PyTorch installation.
+#
+# Tested on:
+# - Python 3.8+
+# - Windows 10/11, macOS, Linux
+# - CUDA 11.8+ (optional, for GPU acceleration)
